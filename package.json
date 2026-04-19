@@ -1,0 +1,13 @@
+{
+  "name": "canva-pro-loja",
+  "version": "1.0.0",
+  "description": "Loja de Canva Pro com integração SyncPayments PIX",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["canva", "pix", "sync", "payments"],
+  "author": "",
+  "license": "ISC"
+}
